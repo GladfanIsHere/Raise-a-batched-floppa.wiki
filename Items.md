@@ -1,4 +1,4 @@
-### **Items**
+
 One of the most **_important things_** in RaBF are the items, these can give you (and your Floppa) some benefits.
 But, some items of the game are confusing, because you can't see what they're going to do, so here is a list with
 all of the game items, with their function and way to get it, hope it helps new players!
