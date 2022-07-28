@@ -1,7 +1,7 @@
 
-One of the most **_important things_** in RaBF are the items, these can give you (and your Floppa) some benefits.
-But, some items of the game are confusing, because you can't see what they're going to do, so here is a list with
-all of the game items, with their function and way to get it, hope it helps new players!
+One of the most **_important things_** in RaBF are the items, these can give you (and your Floppa) some benefits.  
+But, some items of the game are confusing, because you can't see what they're going to do until you use them,  
+so here is a list with all of the game items, with their function and way to get it, hope it helps new players!  
 
 **Food**  
 `Function`:It's pretty self-explanatory, but anyways, it will recover from 0-30 of your Floppa hunger  
