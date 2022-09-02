@@ -25,11 +25,11 @@ so here is a list with all of the game items, with their function and way to get
 `How to get it`:If you're lucky, a traveller will step into your house and will offer you the Mr.Beast event ticket for 700$ (This is the most expensive item in the game)
 
 **Tag**
-`Function`:The will rename your Floppa to whatever name you want! (There are some easter-eggs with the names)
-`How to get it`:You can buy the Tag for 500$ in the shop
+`Function`:The will rename your Floppa to whatever name you want! (There are some easter-eggs with the names)     
+`How to get it`:You can buy the Tag for 500$ in the shop     
 
 **Fop soda**
-`Function`:The Fop soda will heal your Floppa by 5
-`How to get it`:You can buy the Fop soda in the shop for 30$
+`Function`:The Fop soda will heal your Floppa by 5     
+`How to get it`:You can buy the Fop soda in the shop for 30$     
 
 _**I hope this guide could help you with the items in the game, if a new item is added, this page will be updated to add that item, hope you enjoyed reading this :)**_ _Try "Terra"..._
