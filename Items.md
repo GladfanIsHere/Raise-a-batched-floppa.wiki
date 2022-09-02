@@ -25,7 +25,7 @@ so here is a list with all of the game items, with their function and way to get
 `How to get it`:If you're lucky, a traveller will step into your house and will offer you the Mr.Beast event ticket for 700$ (This is the most expensive item in the game)
 
 **Tag**     
-`Function`:The will rename your Floppa to whatever name you want! (There are some easter-eggs with the names)     
+`Function`:The tag will rename your Floppa to whatever name you want! (There are some easter-eggs with the names)     
 `How to get it`:You can buy the Tag for 500$ in the shop     
 
 **Fop soda**      
