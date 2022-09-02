@@ -58,4 +58,22 @@
 - Added Bandit events
 - Death messages are now stored in a .fdata file
 
+## V 0.1.3 [Hard Patch]
+
+**Bugfixes:**
+
+- Fixed the game _crashing_ when pressing "**new game**" in the game over screen
+- Fixed **Mr. Beast Event Ticket** _crashing_ the game
+- Fixed some _sanity text not showing up_ when your Floppa's Sanity was less than **20/60**
+- Fixed some **_spelling errors_**
+
+**Updates:**
+
+- Added **Hard mode**
+- Added **2** _new items_
+- Your **Floppa name** will show in some actions you _realize_
+- Changed the game's **window title**
+- Changed **2** _splashes_
+- Lowered Sanity Pills' price from **300$ to 230$** (In _normal mode_)
+
 **_This is the current general changelog, when a version is added it will be added here too_**
