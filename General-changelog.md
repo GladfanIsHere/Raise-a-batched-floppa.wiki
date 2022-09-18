@@ -76,4 +76,36 @@
 - Changed **2** _splashes_
 - Lowered Sanity Pills' price from **300$ to 230$** (In _normal mode_)
 
+## v0.1.4 [Update Patch]
+
+**Bugfixes**:
+
+- Fixed some unexpected crashes
+- Fixed some misspelling errors
+
+**Updates**:
+
+- Changed the game's window size
+- Changed the shop choice from "Buy something" to "Item shop" 
+- Tweaked the shop's UI a bit
+- Deleted the normal mode selection mentioning a "tutorial"
+- Changed the shop's input
+- Added some new items
+- Added shop categories
+- Added a delete saved slots feature
+- Added an update old slots feature
+- Changed the 'pause' text
+- Re-changed the price of the items in the shop of hard mode
+- Now, it should be easier to age up your Floppa (in Normal mode)
+- Now saving will cost you 1 (N Mode) or 3 (H Mode) of your Floppa's health, this was made so the grinding is a bit more controlled
+- Updated the hard mode saving system
+- Now the background color changes when you select 'Load game'
+- Changed the UI a bit, remember that this is experimental and it could change
+
+**Hotfixes**:
+
+- Now the version of a slot is stored correctly
+- Tweaked the UI a bit, again
+- Updated update.bat's update system
+
 **_This is the current general changelog, when a version is added it will be added here too_**
